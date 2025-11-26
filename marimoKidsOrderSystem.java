@@ -5,7 +5,7 @@ import java.util.Scanner;
 
 public class marimoKidsOrderSystem {
     public static void main(String[] args) throws IOException {
-        
+
         String ms = "Manggo Sago";
         String cc = "Cheese Cuit";
         String as = " Alvocad Sago";
