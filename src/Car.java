@@ -9,7 +9,7 @@ public class Car {
 
     public String greatingName(String name) {
 
-        return ("Hai " + name + " Selamat Datang");
+        return ("Hai " + name + " Selamat pagi");
     }
 
 
